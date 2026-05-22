@@ -1,0 +1,90 @@
+====================================================
+       RESUMEN DEL PROYECTO AJAX - QUÉ HACE CADA CARPETA
+====================================================
+
+----------------------------------------------------
+PRACTICA 1 - AJAX básico con XMLHttpRequest
+[ TECNOLOGÍA: XMLHttpRequest puro ]
+----------------------------------------------------
+Es la práctica más simple. Al pulsar un botón, hace una petición
+AJAX a un archivo de texto (xmlhttp_info.txt) y muestra su contenido
+en la página SIN recargarla. Es el ejemplo más básico de cómo
+funciona XMLHttpRequest de forma manual.
+
+----------------------------------------------------
+PRACTICA 2 - Sistema de votación
+[ TECNOLOGÍA: XMLHttpRequest puro ]
+----------------------------------------------------
+Muestra una imagen y permite al usuario escribir su nombre y
+darle una puntuación del 1 al 10. Al votar, envía los datos
+al servidor por AJAX (GET), el servidor los guarda en un archivo
+de texto (puntuacio.txt) y devuelve una tabla con todos los votos
+acumulados hasta el momento.
+
+----------------------------------------------------
+PRACTICA 3 - Signos del zodíaco
+[ TECNOLOGÍA: XMLHttpRequest puro ]
+----------------------------------------------------
+Muestra un menú con los 12 signos del zodíaco. Al hacer clic en
+uno, hace una petición AJAX al servidor con el código del signo
+y el servidor devuelve el horóscopo del día junto con la imagen
+del signo. Todo se muestra en la misma página sin recargar.
+
+----------------------------------------------------
+PRACTICA 4 - Leer un archivo XML con AJAX
+[ TECNOLOGÍA: XMLHttpRequest puro + XML ]
+----------------------------------------------------
+Al pulsar un botón, hace una petición AJAX a un archivo XML
+(llista.xml) que contiene una lista de libros. Parsea el XML
+recibido, extrae el autor y el título de cada libro y los
+muestra en la página como párrafos HTML.
+
+----------------------------------------------------
+PRACTICA 5 - Tienda deportiva con jQuery .load()
+[ TECNOLOGÍA: jQuery → .load() ]
+----------------------------------------------------
+Muestra una tienda con raquetas de tenis y palas de pádel.
+Al hacer clic en un producto, carga su descripción e imagen
+usando jQuery .load(). Los productos de tenis se piden por GET
+y los de pádel por POST.
+
+----------------------------------------------------
+PRACTICA 6 - Tienda deportiva con animación de carga
+[ TECNOLOGÍA: jQuery → .load() + ajaxStart() + ajaxStop() ]
+----------------------------------------------------
+Es exactamente igual que la práctica 5 pero añade un gif de
+carga (loading.gif) que aparece mientras el servidor procesa
+la petición. El servidor tiene un sleep(2) para simular lentitud
+y poder ver la animación. Usa ajaxStart y ajaxStop de jQuery
+para controlar cuándo mostrar y ocultar el gif.
+
+----------------------------------------------------
+PRACTICA 7 - Operaciones matemáticas
+[ TECNOLOGÍA: jQuery → $.get() y $.post() ]
+----------------------------------------------------
+Tiene dos formularios: uno calcula el cuadrado de un número
+(usando $.get) y otro calcula la raíz cuadrada (usando $.post).
+El servidor recibe el número, hace el cálculo con PHP y devuelve
+el resultado. Sirve para aprender la diferencia entre $.get y $.post.
+
+----------------------------------------------------
+PRACTICA 8 - Buscar persona por DNI
+[ TECNOLOGÍA: jQuery → $.getJSON() ]
+----------------------------------------------------
+El usuario introduce un DNI (solo existen el 1, 2 y 3).
+Al pulsar el botón, hace una petición AJAX al servidor que
+devuelve los datos de esa persona en formato JSON (nombre,
+apellido y dirección). Sirve para aprender a trabajar con
+respuestas JSON usando $.getJSON de jQuery.
+
+----------------------------------------------------
+PRACTICA 9 - Encuesta con gráfico
+[ TECNOLOGÍA: jQuery → $.ajax() + Chart.js + MySQL ]
+----------------------------------------------------
+Muestra una encuesta con 3 opciones de lenguaje (PHP, ASP, JSP).
+Al votar, envía la opción al servidor usando $.ajax(), el servidor
+guarda el voto en una base de datos MySQL, consulta los votos
+totales y devuelve un gráfico de barras hecho con Chart.js que
+muestra los resultados en tiempo real.
+
+====================================================

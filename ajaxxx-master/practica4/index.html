@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Pràctica 4</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="StyleSheet" href="estils.css" type="text/css">
+        <script>
+        // Espera a que toda la página esté cargada
+        window.onload = function () {
+            // Asigna la función al clic del botón
+            document.getElementById("boto1").addEventListener("click", function () {
+                // Crea el objeto para hacer la petición AJAX
+                var peticio = new XMLHttpRequest();
+
+                // Prepara la petición GET al archivo XML (true = asíncrono)
+                peticio.open("GET", "llista.xml", true);
+
+                // Se ejecuta cada vez que cambia el estado de la petición
+                peticio.onreadystatechange = function () {
+                    // Cuando la petición está completa y el servidor responde OK
+                    if (peticio.readyState === 4 && peticio.status === 200) {
+                        // Obtiene la respuesta parseada como documento XML (no como texto)
+                        var documentXML = peticio.responseXML;
+
+                        // Obtiene todos los nodos <Llibre> del XML
+                        var llibres = documentXML.getElementsByTagName("Llibre");
+
+                        var res = ""; // Variable para acumular el HTML resultante
+
+                        // Recorre cada libro del XML
+                        for (var i = 0; i < llibres.length; i++) {
+                            // Extrae el texto del nodo <Autor> del libro actual
+                            var autor = llibres[i].getElementsByTagName("Autor")[0].textContent;
+                            // Extrae el texto del nodo <Titol> del libro actual
+                            var titol = llibres[i].getElementsByTagName("Titol")[0].textContent;
+                            // Construye un párrafo HTML con los datos del libro
+                            res += "<p>Autor: " + autor + ", Títol: " + titol + "</p>";
+                        }
+
+                        // Inserta todos los libros en el div #resultado
+                        document.getElementById("resultado").innerHTML = res;
+                    }
+                };
+
+                // Envía la petición al servidor
+                peticio.send();
+            });
+        };
+        </script>
+    </head>
+    <body>
+        <h1>AJAX: Pràctica 4</h1>
+        <button class="button" id="boto1">Mostrar Obres Literàries</button>
+        <div id="resultado"></div>
+    </body>
+</html>

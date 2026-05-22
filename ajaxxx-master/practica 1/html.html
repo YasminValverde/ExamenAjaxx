@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Using the XMLHttpRequest Object</h2>
+
+<div id="demo">
+<button type="button" onclick="loadXMLDoc()">Change Content</button>
+</div>
+
+<script>
+function loadXMLDoc() {
+  // Crea el objeto XMLHttpRequest para hacer peticiones al servidor sin recargar la página
+  var xhttp = new XMLHttpRequest();
+
+  // Se ejecuta cada vez que cambia el estado de la petición
+  xhttp.onreadystatechange = function() {
+    // readyState 4 = petición completada | status 200 = respuesta OK del servidor
+    if (this.readyState == 4 && this.status == 200) {
+      // Inserta el texto recibido del servidor dentro del div #demo
+      document.getElementById("demo").innerHTML = this.responseText;
+    }
+  };
+
+  // Prepara la petición GET al archivo de texto (true = asíncrono, no bloquea la página)
+  xhttp.open("GET", "xmlhttp_info.txt", true);
+
+  // Envía la petición al servidor
+  xhttp.send();
+}
+</script>
+
+</body>
+</html>

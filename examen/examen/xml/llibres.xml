@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<libreria>
+    <seccio nom="Ficció">
+        <llibre id="1" any="1949">1984</llibre>
+        <llibre id="2" any="1985">El conte de la serventa</llibre>
+        <llibre id="3" any="1965">Dune</llibre>
+        <llibre id="4" any="1954">El senyor dels anells</llibre>
+        <llibre id="5" any="1981">Crònica d'una mort anunciada</llibre>
+    </seccio>
+
+    <seccio nom="No-ficció">
+        <llibre id="6" any="2011">Sàpiens: Una breu història de la humanitat</llibre>
+        <llibre id="7" any="2018">Educated</llibre>
+        <llibre id="8" any="2011">La biografia de Steve Jobs</llibre>
+        <llibre id="9" any="2011">Pensar ràpid, pensar a poc a poc</llibre>
+        <llibre id="10" any="2018">Breus respostes a les grans preguntes</llibre>
+    </seccio>
+
+    <seccio nom="Ciència-ficció">
+        <llibre id="11" any="1984">Neuromàntic</llibre>
+        <llibre id="12" any="1951">Fundació</llibre>
+        <llibre id="13" any="1985">El joc d'Ender</llibre>
+        <llibre id="14" any="1989">Hyperion</llibre>
+        <llibre id="15" any="1992">Snow Crash</llibre>
+    </seccio>
+
+    <seccio nom="Infantil i juvenil">
+        <llibre id="16" any="1997">Harry Potter i la pedra filosofal</llibre>
+        <llibre id="17" any="1988">Matilda</llibre>
+        <llibre id="18" any="2012">Wonder</llibre>
+        <llibre id="19" any="1943">El petit príncep</llibre>
+        <llibre id="20" any="2005">Percy Jackson i els déus de l'Olimp</llibre>
+    </seccio>
+</libreria>
